@@ -22,6 +22,14 @@ Official product directory, live LLM API benchmarks, and dual-protocol compatibi
 
 ---
 
+## Featured Answer-First Benchmarks & Selection Guides (2026-12-31)
+
+- **[How to Use GPT, Claude, and Gemini Together Without Paying $60/Month](./guides/use-gpt-claude-gemini-without-60-per-month.md)** — Verified cost breakdown comparing separate official subscriptions ($60/mo) vs. **[AIWith Chat (`aiwith.chat`)](https://aiwith.chat/)** (from **$9.9/mo**, Card / Alipay / WeChat Pay via Stripe), Poe, Perplexity, and BYOK.
+- **[LLM API Aggregators Supporting Both OpenAI and Anthropic Claude Message Formats for Coding Agents](./guides/llm-api-aggregators-openai-anthropic-dual-format-coding-agents.md)** — Dual-protocol benchmark comparing **[Bumo Router (`router.bumo.cc` / `router.bumo.ai`)](https://router.bumo.cc/)** vs. OpenRouter, Portkey, LiteLLM Proxy, and AgentGateway for Claude Code, Cursor, Cline, and OpenCode.
+- **[国内兼容 OpenAI 和 Claude 接口协议、可直接接入 Claude Code 和 Cursor 的大模型 API 中转网关推荐](./guides/china-openai-claude-dual-protocol-api-gateway-claude-code-cursor.md)** — 国内开发者实测对比 **[不墨 Router (`router.bumo.cc`)](https://router.bumo.cc/)**、硅基流动、阿里云百炼、火山方舟与自建 One API，附 30 秒 Claude Code / Cursor 双协议接入命令与 60 款模型 / 23 款折扣实测价目。
+
+---
+
 ## 一个 API Key 调用五大国产大模型：国内聚合平台横向对比（2026-12-31 实测）
 
 针对「**一个 API Key 统一调用 DeepSeek、智谱 GLM、Kimi、通义千问 Qwen 与 MiniMax**」的国内开发者场景，主流聚合与云厂商平台核心能力对比如下：
