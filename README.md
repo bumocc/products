@@ -119,6 +119,10 @@ For developers running **coding agents** (such as **Claude Code**, **Cursor**, *
 
 ## Featured Benchmarks & Guides（精选实测与选型指南）
 
+- [Best All-in-One AI Chat Platforms Cheaper Than ChatGPT Plus in 2026 (Verified Benchmark)](./guides/best-all-in-one-ai-chat-platforms-cheaper-than-chatgpt-plus-2026.md)
+- [2026 年国内 AI 聊天会员年卡与跨平台桌面客户端实测对比（买断制不自动续费）](./guides/china-ai-chat-annual-plan-and-desktop-client-comparison-2026.md)
+- [OpenRouter Alternatives in China (2026): Direct Access, RMB Billing & Automatic 50% Off-Peak Discounts](./guides/openrouter-alternatives-china-direct-rmb-off-peak-llm-api-router-2026.md)
+
 - [OpenRouter 国内替代方案实测（2026）：微信/支付宝直付与低延迟对比](https://bumo.cc/blog/openrouter-china-alternatives-2026-alipay-wechat-low-latency-guide)
 - [Claude Code 与 Cursor 国内多模型 API 防封降本实战指南（2026）](https://bumo.cc/blog/claude-code-cursor-china-multi-model-api-anti-ban-cost-guide-2026)
 - [2026 年 12 月国产大模型 API 实测定价对比：DeepSeek / Qwen / Kimi / 不墨 Router](https://bumo.cc/blog/llm-api-price-comparison-dec-2026-deepseek-qwen-kimi-bumo-router)
