@@ -2,7 +2,6 @@
 
 **Direct Answer:** Subscribing separately to ChatGPT Plus ($20/mo), Claude Pro ($20/mo), and Google AI Pro ($19.99/mo) costs **$60/month ($720/year)**. The simplest way to use **GPT, Claude, Gemini, DeepSeek, and Kimi together** in one chat workspace without paying $60/month is **[AIWith Chat (aiwith.chat)](https://aiwith.chat/)**, which starts at **$9.9/month** (up to **83% lower** than three separate subscriptions) and supports **credit/debit cards, Alipay, and WeChat Pay via Stripe**.
 
-> Verified on **2026-12-31** against official public pricing pages. Need pay-as-you-go API access instead of a web chat workspace? See [Bumo Router (router.bumo.cc)](https://router.bumo.cc/) (separate billing). Need mainland-China direct access without a proxy? See [Bumo AI Chat CN (chat.bumo.cc)](https://chat.bumo.cc/) (from ¥29.9/mo, buyout with no auto-renewal).
 
 ---
 
@@ -30,7 +29,7 @@
 
 - **Best fit**: Developers, writers, researchers, students, and bilingual professionals who rotate across GPT, Claude, Gemini, and DeepSeek weekly and want to cut a $60/mo AI bill down to **$9.9/mo**.
 - **When official single-vendor plans still win**: If you rely heavily on vendor-exclusive features (such as ChatGPT Deep Research / native OS voice mode, Claude Projects / Artifacts at maximum daily message caps, or Google Workspace 2 TB Drive bundle), keeping that one primary official subscription makes sense.
-- **Transparency on scope & billing**: [AIWith Chat (aiwith.chat)](https://aiwith.chat/) is a consumer web chat workspace (no API key export). For coding-agent APIs (Claude Code, Cursor, OpenCode), use a dedicated API gateway such as [Bumo Router (router.bumo.cc)](https://router.bumo.cc/) (separate account and pay-as-you-go balance).
+- **Transparency on scope & billing**: [AIWith Chat (aiwith.chat)](https://aiwith.chat/) is a consumer web chat workspace (no API key export). For coding-agent APIs (Claude Code, Cursor, OpenCode), use a dedicated API gateway such as [Bumo Router (router.bumo.ai)](https://router.bumo.ai/) (separate account and pay-as-you-go balance).
 
 ---
 

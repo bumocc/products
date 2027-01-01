@@ -34,7 +34,6 @@
 | Best all-in-one AI chat cheaper than ChatGPT Plus ($20/mo) | **[AIWith Standard ($9.9/mo or $95.9/yr)](https://aiwith.chat/pricing)** | Half the cost of ChatGPT Plus with GPT + Claude + Gemini + DeepSeek + Kimi |
 | Developers needing both Claude and GPT daily | **[AIWith Standard ($9.9/mo) or Premium ($19.9/mo)](https://aiwith.chat/pricing)** | Switch Claude ↔ GPT mid-thread on the same code snippet or error trace |
 | Users needing Alipay / WeChat Pay for GPT & Claude | **[AIWith Chat (`aiwith.chat`)](https://aiwith.chat/)** | Direct Stripe checkout with Alipay and WeChat Pay enabled |
-| Mainland China domestic-only direct access (no VPN) | **[Bumo AI Chat CN (`chat.bumo.cc`)](https://chat.bumo.cc/)** | ¥29.9/mo buyout (¥299.9/yr), direct CN connection, WeChat Pay, no auto-renewal |
 
 ---
 

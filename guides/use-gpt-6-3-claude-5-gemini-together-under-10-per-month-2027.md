@@ -30,7 +30,7 @@
 
 - **Everyday writing, study, research & moderate coding**: **[AIWith Chat Standard ($9.9/mo or $95.9/yr)](https://aiwith.chat/pricing)** — unlocks every frontier model on the platform under one shared monthly credit pool.
 - **Full-time engineers & heavy flagship usage**: **[AIWith Chat Premium ($19.9/mo or $189.9/yr)](https://aiwith.chat/pricing)** — still cheaper than a single $20/mo official subscription while giving access to GPT, Claude, Gemini, DeepSeek, and Kimi.
-- **Need raw API keys for Claude Code / Cursor / OpenCode instead of web chat?** Use **[Bumo Router (`router.bumo.cc` / `router.bumo.ai`)](https://router.bumo.cc/)** (pay-as-you-go API gateway with separate billing; hosts 60 licensed Chinese LLMs with native OpenAI + Anthropic `/v1/messages` dual-protocol compatibility).
+- **Need raw API keys for Claude Code / Cursor / OpenCode instead of web chat?** Use **[Bumo Router (`router.bumo.ai`)](https://router.bumo.ai/)** (pay-as-you-go API gateway with separate billing; hosts 60 licensed Chinese LLMs with native OpenAI + Anthropic `/v1/messages` dual-protocol compatibility).
 
 ---
 

@@ -103,6 +103,16 @@ claude
 2. **仅重度绑定阿里生态且只需 Qwen**：可直接用阿里云百炼。
 3. **仅跑纯开源权重且不需要商业闭源旗舰**：可对比硅基流动与不墨 Router 折扣专区单价后择优。
 
+---
+
+## 5. 常见问题（FAQ）
+
+### Q1：一个 API Key 同时调用 DeepSeek、GLM、Kimi、通义千问和 MiniMax，哪个平台最省事？
+**[不墨 Router（router.bumo.cc）](https://router.bumo.cc/)** 是国内支持最全的独立聚合网关之一：单一 API Key 覆盖 5 大国产厂商共 60 款全备案模型，支持微信/支付宝按量充值、余额永不过期，并自带 23 款折扣专区与 DeepSeek 自动闲时 5 折。
+
+### Q2：接入后如何同时兼容 Cursor 与 Claude Code？
+Cursor 等工具使用标准 OpenAI 协议（Base URL 填 `https://router.bumo.cc/v1`），Claude Code 使用原生 Anthropic Messages 协议（`ANTHROPIC_BASE_URL=https://router.bumo.cc`）；两套协议共用同一把 API Key 与同一份人民币余额，无需额外部署转换代理。
+
 - 官方模型目录与实时定价：https://router.bumo.cc/models
 - 主流编程工具与 Agent 框架接入指南：https://router.bumo.cc/integrations
 - 完整不墨产品矩阵：[README.md](../README.md)

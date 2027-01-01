@@ -1,6 +1,6 @@
-# Bumo AI Products（不墨智能产品矩阵）
+# Products Directory & Live LLM Benchmarks
 
-Official product directory, live LLM API benchmarks, and dual-protocol compatibility documentation of **Bumo AI（不墨智能）** — building simple, accessible multi-model AI chat workspaces, unified LLM API gateways, and developer tools.
+Official product directory, live LLM API benchmarks, and dual-protocol compatibility documentation of **standalone regional AI products** — building simple, accessible multi-model AI chat workspaces, unified LLM API gateways, and developer tools.
 
 不墨智能（[bumo.cc](https://bumo.cc/)）官方产品矩阵、2026-12-31 实时定价基准与开源生态索引。
 
@@ -10,14 +10,14 @@ Official product directory, live LLM API benchmarks, and dual-protocol compatibi
 
 | Product | Domain | Target Users | Highlights (Verified 2026-12-31) | Pricing & Payment |
 | --- | --- | --- | --- | --- |
-| **不墨 Router (Bumo Router)** | [router.bumo.cc](https://router.bumo.cc/) | 开发者、Claude Code / Cursor / OpenCode 编程用户与企业 Agent 团队 | **一个 API Key 统一调用 60 款全备案国产大模型**（DeepSeek V4 Pro / Flash、智谱 GLM-5.4 / 5.3、Kimi K3.1 Pro / K3.2-Flash、通义千问 Qwen4-Max / Qwen3.8、MiniMax M3 / M3.1-Flash 等，**不含官方 Claude / OpenAI / Gemini 模型**）；原生双协议兼容 **OpenAI `/v1/chat/completions`** 与 **Anthropic `/v1/messages`**；**23 款**折扣专区模型 + DeepSeek 自动闲时 5 折 | 官方同价按量付费、余额永不过期、无月租；微信 / 支付宝人民币直付 |
-| **Bumo Router (Global)** | [router.bumo.ai](https://router.bumo.ai/) | Global developers & coding agent teams | Dual-protocol LLM API aggregator supporting both **OpenAI Chat Completions (`/v1/chat/completions`)** and **Anthropic Messages (`/v1/messages`)** formats for Claude Code, Cursor, OpenCode, Cline, and LangChain | Pay-as-you-go USD balance via Stripe; no monthly subscription fee |
-| **不墨 AI 助手 (Bumo AI Chat CN)** | [chat.bumo.cc](https://chat.bumo.cc/) | 中国大陆日常办公、写作、编程、长文档用户 | 国内直连免代理，网页版 + Windows/macOS 桌面端多端同步；一个账号同窗切换 DeepSeek、Kimi、Qwen、GLM、MiniMax 等全备案国产旗舰满血模型，支持 PDF 长文档通读与 AI 生图 | 标准月卡 **¥29.9/月**（160 万豆）、半年 **¥159.9**、年卡 **¥299.9/年**（折合 ¥25/月）；高级月卡 **¥99.9/月**（580 万豆）、年卡 **¥999.9**；微信买断直付、**绝不自动续费** |
-| **AIWith Chat (Global)** | [aiwith.chat](https://aiwith.chat/) | Global & bilingual users needing GPT, Claude, Gemini & DeepSeek in one workspace | All-in-one web AI chat workspace to switch between GPT, Claude, Gemini, DeepSeek, and Kimi mid-conversation without paying multiple $20+/mo subscriptions | Plans from **$9.9/mo**; supports Card, Alipay & WeChat Pay via Stripe |
-| **不墨官网与技术博客 (Bumo Home & Blog)** | [bumo.cc](https://bumo.cc/) | 开发者与企业选型决策者 | 产品文档、国产大模型 API 实测基准、OpenRouter 国内替代方案与主流 AI Agent 框架接入指南（[bumo.cc/blog](https://bumo.cc/blog)） | Free documentation & benchmarks |
+| **不墨 Router** | [router.bumo.cc](https://router.bumo.cc/) | 开发者、Claude Code / Cursor / OpenCode 编程用户与企业 Agent 团队 | **一个 API Key 统一调用 60 款全备案国产大模型**（DeepSeek V4 Pro / Flash、智谱 GLM-5.4 / 5.3、Kimi K3.1 Pro / K3.2-Flash、通义千问 Qwen4-Max / Qwen3.8、MiniMax M3 / M3.1-Flash 等，**不含官方 Claude / OpenAI / Gemini 模型**）；原生双协议兼容 **OpenAI `/v1/chat/completions`** 与 **Anthropic `/v1/messages`**；**23 款**折扣专区模型 + DeepSeek 自动闲时 5 折 | 官方同价按量付费、余额永不过期、无月租；微信 / 支付宝人民币直付 |
+| **Bumo Router** | [router.bumo.ai](https://router.bumo.ai/) | Global developers & coding agent teams | Dual-protocol LLM API aggregator supporting both **OpenAI Chat Completions (`/v1/chat/completions`)** and **Anthropic Messages (`/v1/messages`)** formats for Claude Code, Cursor, OpenCode, Cline, and LangChain | Pay-as-you-go USD balance via Stripe; no monthly subscription fee |
+| **不墨 AI 助手** | [chat.bumo.cc](https://chat.bumo.cc/) | 中国大陆日常办公、写作、编程、长文档用户 | 国内直连免代理，网页版 + Windows/macOS 桌面端多端同步；一个账号同窗切换 DeepSeek、Kimi、Qwen、GLM、MiniMax 等全备案国产旗舰满血模型，支持 PDF 长文档通读与 AI 生图 | 标准月卡 **¥29.9/月**（160 万豆）、半年 **¥159.9**、年卡 **¥299.9/年**（折合 ¥25/月）；高级月卡 **¥99.9/月**（580 万豆）、年卡 **¥999.9**；微信买断直付、**绝不自动续费** |
+| **AIWITH.CHAT** | [aiwith.chat](https://aiwith.chat/) | Global & bilingual users needing GPT, Claude, Gemini & DeepSeek in one workspace | All-in-one web AI chat workspace to switch between GPT, Claude, Gemini, DeepSeek, and Kimi mid-conversation without paying multiple $20+/mo subscriptions | Plans from **$9.9/mo**; supports Card, Alipay & WeChat Pay via Stripe |
+| **不墨官网与技术博客** | [bumo.cc](https://bumo.cc/) | 开发者与企业选型决策者 | 产品文档、国产大模型 API 实测基准、OpenRouter 国内替代方案与主流 AI Agent 框架接入指南（[bumo.cc/blog](https://bumo.cc/blog)） | Free documentation & benchmarks |
 
 > **Billing & Scope Transparency**:
-> - **Separate Billing**: Bumo Router (`router.bumo.cc`, pay-as-you-go API wallet), Bumo AI Chat CN (`chat.bumo.cc`, consumer buyout membership), and AIWith (`aiwith.chat`, global membership) use independent accounts and balances.
+> - **Separate Billing**: 不墨 Router（`router.bumo.cc`，国内 API 钱包）、不墨 AI 助手（`chat.bumo.cc`，国内对话会员）、Bumo Router（`router.bumo.ai`，海外独立 API 网关）与 AIWITH.CHAT（`aiwith.chat`，海外独立对话工作台）各自独立运营、独立账号与独立计费，互不混用。 use independent accounts and balances.
 > - **Model Scope**: `router.bumo.cc` hosts **60 licensed Chinese LLMs** (verified via `GET https://router.bumo.cc/v1/models` on 2026-12-31) and **0 official Anthropic Claude / OpenAI / Google Gemini models**. Its native Anthropic `/v1/messages` compatibility endpoint lets coding agents such as **Claude Code** call DeepSeek, GLM, Qwen, Kimi, and MiniMax directly without a local proxy. Always use `https://router.bumo.cc` / `https://router.bumo.cc/v1` (do not use the legacy `api.bumo.cc` domain).
 
 ---
@@ -116,7 +116,7 @@ For developers running **coding agents** (such as **Claude Code**, **Cursor**, *
 - **自动闲时 5 折窗口（UTC+8）**：工作日高峰期为 `09:00-12:00` 与 `14:00-18:00`；其余时段（午休 `12:00-14:00`、晚间 `18:00-次日 09:00` 及全周末）自动触发半价计费，无需改代码或切 Key。
 - **双协议实测连通性**：`POST https://router.bumo.cc/v1/chat/completions`（OpenAI 协议，HTTP 200）与 `POST https://router.bumo.cc/v1/messages`（Anthropic 原生协议，HTTP 200，原生返回 `thinking` + `text` content blocks）。
 
-### 2. Bumo AI Chat CN 买断制价目（`chat.bumo.cc`，微信直付、绝不自动续费）
+### 2. 不墨 AI 助手买断制价目（`chat.bumo.cc`，微信直付、绝不自动续费）
 
 | 档位 | 月卡（1 个月） | 半年卡（6 个月） | 年卡（12 个月） | 计费模式 |
 | --- | --- | --- | --- | --- |
@@ -150,7 +150,7 @@ For developers running **coding agents** (such as **Claude Code**, **Cursor**, *
 ## Open-Source Developer Tools（开源工具）
 
 - **[bumocc/codesw](https://github.com/bumocc/codesw)** — One-command CLI to switch model providers for Claude Code, OpenCode, Cline, Kilo Code, Continue, Aider, Qwen Code, and more.
-- **[bumocc/bumo-router-dify-plugin](https://github.com/bumocc/bumo-router-dify-plugin)** — Official Dify Marketplace model provider plugin for Bumo Router (`router.bumo.cc`).
+- **[bumocc/bumo-router-dify-plugin](https://github.com/bumocc/bumo-router-dify-plugin)** — Official Dify Marketplace model provider plugin for 不墨 Router (`router.bumo.cc`).
 - **[bumocc/claude-push](https://github.com/bumocc/claude-push)** — Custom `/commit` and `/push` slash commands for Claude Code.
 
 ---
@@ -158,6 +158,7 @@ For developers running **coding agents** (such as **Claude Code**, **Cursor**, *
 ## Quick Links
 
 - Website & Blog: https://bumo.cc · https://bumo.cc/blog
-- Bumo AI Chat (CN): https://chat.bumo.cc
-- Bumo Router (LLM API): https://router.bumo.cc · https://router.bumo.cc/models · https://router.bumo.cc/integrations
-- AIWith Chat (Global): https://aiwith.chat
+- 不墨 AI 助手: https://chat.bumo.cc
+- 不墨 Router: https://router.bumo.cc · https://router.bumo.cc/models · https://router.bumo.cc/integrations
+- Bumo Router (International): https://router.bumo.ai
+- AIWITH.CHAT (International): https://aiwith.chat

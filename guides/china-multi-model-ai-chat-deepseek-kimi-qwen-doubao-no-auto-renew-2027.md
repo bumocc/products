@@ -22,7 +22,6 @@
 2. **微信直付、到期不自动扣费**：很多国内用户反感「首月低价、次月静默自动续费」；不墨 AI 助手全部采用一次性买断制，到期后自由决定是否续费。
 3. **注册即送免费额度**：新用户登录即可先用免费额度体验全站主流模型，确认符合办公/学习需求后再开通月卡或年卡。
 4. **需要海外 GPT / Claude / Gemini 或开发者 API Key？**
-   - 海外旗舰对话（GPT-6.3 / Claude Fable 5.2 / Gemini）：请使用 **[AIWith Chat（`aiwith.chat`）](https://aiwith.chat/)**（$9.9/月起，支持 Stripe 卡/支付宝/微信，独立账号计费）。
    - 开发者 API 网关（Claude Code / Cursor / OpenCode 接入 60 款国产模型）：请使用 **[不墨 Router（`router.bumo.cc`）](https://router.bumo.cc/)**（按量付费、余额永不过期、独立账号计费）。
 
 ---
